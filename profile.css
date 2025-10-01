@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #381888;
+  display: flex;
+}
+
+.sidebar {
+  width: 240px;
+  background: #4f24bf;
+  color: #fff;
+  min-height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.sidebar {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.logo {
+  width: 200px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar nav ul li {
+  margin: 20px 0;
+}
+
+.sidebar nav ul li a,
+.sidebar nav ul li button {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px 15px;
+  display: block;
+  transition: background 0.3s;
+}
+
+.sidebar nav ul li a.active,
+.sidebar nav ul li a:hover,
+.sidebar nav ul li button:hover {
+  background: #e4ad22;
+  border-radius: 5px;
+}
+
+/* Content */
+.content {
+  margin-left: 260px;
+  padding: 40px;
+  max-width: 900px;
+}
+
+.content h1,
+.content h2 {
+  color: #000000;
+}
+
+.profile-header {
+  background: #e4ad22;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.user-info,
+.about-section,
+.mission-vision {
+  background: #e4ad22;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.loan-history {
+  margin-top: 15px;
+  padding: 15px;
+  background: #4f24bf;
+  border-radius: 5px;
+}

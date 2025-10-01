@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "username": "admin",
+      "password": "adminpass",
+      "name": "Admin User",
+      "email": "admin@treasureshop.ph",
+      "role": "admin",
+      "history": []
+    },
+    {
+      "id": "u2",
+      "username": "juan",
+      "password": "juan123",
+      "name": "Juan Dela Cruz",
+      "email": "juan@example.com",
+      "role": "user",
+      "history": [
+        {
+          "id": "t1",
+          "date": "2025-09-15",
+          "item": "Gold Ring",
+          "amount": 5000,
+          "status": "active"
+        }
+      ]
+    }
+  ],
+  "loans": [
+    {
+      "id": "t1",
+      "userId": "u2",
+      "user": "juan",
+      "item": "Gold Ring",
+      "amount": 5000,
+      "status": "active",
+      "date": "2025-09-15"
+    }
+  ]
+}
